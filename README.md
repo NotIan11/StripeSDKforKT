@@ -1,4 +1,4 @@
-# Stripe Payment Demo App
+# Stripe Payment Demo App Instructions
 
 A React Native mobile app with Stripe payment integration, built using Expo.
 
@@ -267,5 +267,3 @@ If you encounter issues:
 2. Verify all configuration values are correct
 3. Test with Stripe's test mode first
 4. Check browser console and backend logs for errors
-
-Your fellow developer should be able to follow this README step-by-step to get Stripe fully integrated and working! 🎉
